@@ -1,8 +1,8 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225230175
+# Name: Mohamed Hafees R
+# Date: 01-12-2026
 
 
 # AIM:
@@ -38,6 +38,7 @@ Defining and organizing functional requirements in a system
 Specifying the context and requirements of a system
 
 → Modeling the basic flow of events in a sina use case.
+<img width="1021" height="832" alt="501804240-1c9b5ff6-a2d8-4490-9dc3-5ac516843a35" src="https://github.com/user-attachments/assets/fd02af34-3dc6-4b0f-8539-46b7bf5d9e35" />
 
 
 
@@ -58,6 +59,7 @@ Better understand the general overview of the schematics of an application.
 Visually express any specific needs of a system and disseminate that information throughout the business.
 
 Create detailed charts that…
+<img width="1004" height="699" alt="501804269-69243329-66ad-498a-9928-786df7f73126" src="https://github.com/user-attachments/assets/36f5e186-5012-4c00-8778-d565c8dd3fa1" />
 
 
 
@@ -66,6 +68,7 @@ Create detailed charts that…
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
+<img width="1034" height="906" alt="501804296-28a46472-c685-4344-b5a2-20239d85a0a3" src="https://github.com/user-attachments/assets/4060c32e-218b-4442-bdb4-9e754ac1088b" />
 
 
 
@@ -77,6 +80,7 @@ Package diagrams are structural diagrams used to show the organization and arran
 organization of the layered architecture within any UML classifier, such as a software system.
 
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
+<img width="897" height="618" alt="501804308-4fe44b78-58c6-4285-b2eb-d752836c7613" src="https://github.com/user-attachments/assets/17d708d3-6443-46c0-918d-4ac69553dbab" />
 
 
 
@@ -97,6 +101,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
+<img width="879" height="863" alt="501804407-2d02dca4-8f61-410d-8fe9-3cdb6f136e72" src="https://github.com/user-attachments/assets/fa5c39e6-343a-4f0e-9e0e-da1c2c3e4fe0" />
 
 
 
@@ -117,6 +122,7 @@ Represent the details of UML use cases.
 Model the logic of a sophisticated procedure, function, or operation. See how objects and components interact with each other to complete a process.
 
 Plan and understand the detailed functionality of an existing or future scenario.
+<img width="912" height="767" alt="501804406-b08a0a8d-929a-4602-b7e0-b39c8aa6ec3e" src="https://github.com/user-attachments/assets/e63aa6be-49fa-4270-9bf2-af92ea7d8274" />
 
 
 
